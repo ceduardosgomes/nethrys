@@ -17,7 +17,7 @@
       <div class="logo">Nethrys</div>
       <div class="nav-links">
         <a href="#work">Work</a>
-        <a href="about.html">Approach</a>
+        <a href="#approach">Approach</a>
         <a href="#contact">Contact</a>
       </div>
     </nav>
@@ -31,16 +31,23 @@
         <a href="#contact" class="btn-primary">Begin the conversation</a>
       </div>
       <div class="hero-visual">
-        <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+        <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
           <defs>
-            <radialGradient id="g1" cx="40%" cy="30%">
-              <stop offset="0%" stop-color="#0071E3" stop-opacity="0.2"/>
-              <stop offset="70%" stop-color="#0071E3" stop-opacity="0"/>
+            <radialGradient id="heroGrad" cx="35%" cy="30%" r="60%">
+              <stop offset="0%" stop-color="#0071E3" stop-opacity="0.25"/>
+              <stop offset="60%" stop-color="#0071E3" stop-opacity="0.05"/>
+              <stop offset="100%" stop-color="#0071E3" stop-opacity="0"/>
             </radialGradient>
+            <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#0071E3" stop-opacity="0.6"/>
+              <stop offset="100%" stop-color="#0071E3" stop-opacity="0.1"/>
+            </linearGradient>
           </defs>
-          <rect width="400" height="400" rx="40" fill="#F5F5F7"/>
-          <circle cx="160" cy="140" r="120" fill="url(#g1)"/>
-          <path d="M80 280 Q200 180 320 280" stroke="#0071E3" stroke-width="1.5" fill="none" opacity="0.4"/>
+          <rect width="500" height="500" rx="48" fill="#F5F5F7"/>
+          <circle cx="180" cy="160" r="140" fill="url(#heroGrad)"/>
+          <path d="M60 360 Q250 200 440 360" stroke="url(#lineGrad)" stroke-width="2" fill="none"/>
+          <circle cx="320" cy="280" r="60" fill="none" stroke="#0071E3" stroke-width="1" opacity="0.3"/>
+          <circle cx="120" cy="320" r="30" fill="none" stroke="#1D1D1F" stroke-width="0.5" opacity="0.2"/>
         </svg>
       </div>
     </section>
@@ -49,17 +56,37 @@
       <h2>The work</h2>
       <div class="services">
         <div class="service">
-          <div class="service-visual"><svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg"><rect width="300" height="200" rx="16" fill="#E8E8ED"/><circle cx="80" cy="100" r="40" fill="none" stroke="#0071E3" stroke-width="1" opacity="0.5"/></svg></div>
+          <div class="service-visual">
+            <svg viewBox="0 0 360 240" xmlns="http://www.w3.org/2000/svg">
+              <rect width="360" height="240" rx="20" fill="#E8E8ED"/>
+              <circle cx="100" cy="120" r="50" fill="none" stroke="#0071E3" stroke-width="1.5" opacity="0.6"/>
+              <circle cx="100" cy="120" r="25" fill="#0071E3" opacity="0.1"/>
+              <path d="M180 80 L280 160" stroke="#1D1D1F" stroke-width="0.5" opacity="0.3"/>
+            </svg>
+          </div>
           <h3>Exposure Analysis</h3>
           <p>Precise mapping of real exposures, grounded in business context and operational reality.</p>
         </div>
         <div class="service">
-          <div class="service-visual"><svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg"><rect width="300" height="200" rx="16" fill="#F5F5F7"/><path d="M40 160 L150 40 L260 160" fill="none" stroke="#1D1D1F" stroke-width="1" opacity="0.3"/></svg></div>
+          <div class="service-visual">
+            <svg viewBox="0 0 360 240" xmlns="http://www.w3.org/2000/svg">
+              <rect width="360" height="240" rx="20" fill="#F5F5F7"/>
+              <path d="M40 180 L180 40 L320 180" fill="none" stroke="#0071E3" stroke-width="2" opacity="0.5"/>
+              <circle cx="180" cy="110" r="8" fill="#0071E3" opacity="0.4"/>
+            </svg>
+          </div>
           <h3>Targeted Remediation</h3>
           <p>Corrections ordered strictly by actual impact. Nothing by checklist.</p>
         </div>
         <div class="service">
-          <div class="service-visual"><svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg"><rect width="300" height="200" rx="16" fill="#E8E8ED"/><circle cx="150" cy="100" r="50" fill="none" stroke="#0071E3" stroke-width="0.5" opacity="0.6"/></svg></div>
+          <div class="service-visual">
+            <svg viewBox="0 0 360 240" xmlns="http://www.w3.org/2000/svg">
+              <rect width="360" height="240" rx="20" fill="#E8E8ED"/>
+              <circle cx="180" cy="120" r="70" fill="none" stroke="#0071E3" stroke-width="1" opacity="0.4"/>
+              <circle cx="180" cy="120" r="40" fill="none" stroke="#0071E3" stroke-width="0.5" opacity="0.6"/>
+              <circle cx="180" cy="120" r="10" fill="#0071E3" opacity="0.3"/>
+            </svg>
+          </div>
           <h3>Continuous Oversight</h3>
           <p>Sustained visibility that does not burden your team or dilute focus.</p>
         </div>
