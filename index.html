@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>N</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 font-family=%22Inter%22>N</text></svg>">
 </head>
 <body>
   <header>
@@ -30,24 +30,36 @@
         <p class="lead">Nethrys identifies, prioritizes, and resolves exposures with clarity and discretion. No noise. No generic solutions.</p>
         <a href="#contact" class="btn-primary">Begin the conversation</a>
       </div>
-      <div class="hero-visual"></div>
+      <div class="hero-visual">
+        <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="g1" cx="40%" cy="30%">
+              <stop offset="0%" stop-color="#0071E3" stop-opacity="0.2"/>
+              <stop offset="70%" stop-color="#0071E3" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="400" height="400" rx="40" fill="#F5F5F7"/>
+          <circle cx="160" cy="140" r="120" fill="url(#g1)"/>
+          <path d="M80 280 Q200 180 320 280" stroke="#0071E3" stroke-width="1.5" fill="none" opacity="0.4"/>
+        </svg>
+      </div>
     </section>
 
     <section id="work" class="section">
       <h2>The work</h2>
       <div class="services">
         <div class="service">
-          <div class="service-visual one"></div>
+          <div class="service-visual"><svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg"><rect width="300" height="200" rx="16" fill="#E8E8ED"/><circle cx="80" cy="100" r="40" fill="none" stroke="#0071E3" stroke-width="1" opacity="0.5"/></svg></div>
           <h3>Exposure Analysis</h3>
           <p>Precise mapping of real exposures, grounded in business context and operational reality.</p>
         </div>
         <div class="service">
-          <div class="service-visual two"></div>
+          <div class="service-visual"><svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg"><rect width="300" height="200" rx="16" fill="#F5F5F7"/><path d="M40 160 L150 40 L260 160" fill="none" stroke="#1D1D1F" stroke-width="1" opacity="0.3"/></svg></div>
           <h3>Targeted Remediation</h3>
           <p>Corrections ordered strictly by actual impact. Nothing by checklist.</p>
         </div>
         <div class="service">
-          <div class="service-visual three"></div>
+          <div class="service-visual"><svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg"><rect width="300" height="200" rx="16" fill="#E8E8ED"/><circle cx="150" cy="100" r="50" fill="none" stroke="#0071E3" stroke-width="0.5" opacity="0.6"/></svg></div>
           <h3>Continuous Oversight</h3>
           <p>Sustained visibility that does not burden your team or dilute focus.</p>
         </div>
