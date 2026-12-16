@@ -51,7 +51,8 @@ nav {
 
 .nav-links a:hover, .nav-links a:focus-visible {
   color: var(--accent);
-  outline: none;
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
 }
 
 .hero {
@@ -98,6 +99,8 @@ nav {
   transform: translateY(-3px);
   background: #0077ED;
   box-shadow: 0 12px 32px rgba(0,113,227,0.28);
+  outline: 2px solid #0077ED;
+  outline-offset: 4px;
 }
 
 @keyframes fadeUp {
